@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ustozlar — Yulduz Ta'lim Markazi</title>
+  <meta name="description" content="Yulduz Ta'lim Markazining tajribali ustozlari bilan tanishing.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Asosiy mazmunga o'tish</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html"><img src="assets/favicon.svg" width="34" height="34" alt=""><span>Yulduz</span></a>
+      <nav id="menu" class="menu" aria-label="Asosiy menyu">
+        <a href="index.html">Bosh sahifa</a>
+        <a href="courses.html">Kurslar</a>
+        <a href="teachers.html" aria-current="page">Ustozlar</a>
+        <a href="contact.html">Aloqa</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Yorug' va qorong'u rejimni almashtirish">🌓</button>
+        <a class="btn btn-primary btn-sm" href="contact.html">Ro'yxatdan o'tish</a>
+        <button class="icon-btn burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menyuni ochish">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Jamoa</span>
+        <h1>Bizning ustozlar</h1>
+        <p class="lead">Har bir ustoz o'z sohasida tajribali mutaxassis va o'quvchilarga yordam berishni yaxshi ko'radi.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:2rem">
+      <div class="container">
+        <div class="grid grid-4">
+          <article class="card reveal">
+            <div class="avatar av1" aria-hidden="true">DK</div>
+            <h3>Dilnoza Karimova</h3>
+            <span class="tag">Ingliz tili · IELTS</span>
+            <p>8 yillik tajriba. IELTS 8.5. 300 dan ortiq o'quvchini tayyorlagan.</p>
+          </article>
+          <article class="card reveal">
+            <div class="avatar av2" aria-hidden="true">AR</div>
+            <h3>Aziz Rahimov</h3>
+            <span class="tag">Front-end · UI/UX</span>
+            <p>Senior front-end dasturchi. Figma va React bo'yicha mentor.</p>
+          </article>
+          <article class="card reveal">
+            <div class="avatar av3" aria-hidden="true">SY</div>
+            <h3>Sevara Yusupova</h3>
+            <span class="tag">Matematika</span>
+            <p>Respublika olimpiadasi g'oliblarining ustozi, 10 yillik tajriba.</p>
+          </article>
+          <article class="card reveal">
+            <div class="avatar av4" aria-hidden="true">BN</div>
+            <h3>Bobur Nazarov</h3>
+            <span class="tag">Python · Fizika</span>
+            <p>Dasturlash va fizikani sodda misollar bilan tushuntiradi.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html"><img src="assets/favicon.svg" width="34" height="34" alt=""><span>Yulduz</span></a>
+          <p style="color:var(--muted);margin-top:0.8rem">Bilim sari ishonchli qadam. Zamonaviy ta'lim — hamma uchun.</p>
+        </div>
+        <div>
+          <h3>Sahifalar</h3>
+          <ul><li><a href="courses.html">Kurslar</a></li><li><a href="teachers.html">Ustozlar</a></li><li><a href="contact.html">Aloqa</a></li></ul>
+        </div>
+        <div>
+          <h3>Aloqa</h3>
+          <ul><li>📍 Toshkent sh., Namuna ko'chasi 12</li><li>📞 +998 90 123 45 67</li><li>✉️ info@yulduz-markazi.uz</li></ul>
+        </div>
+      </div>
+      <p class="copy">© <span id="year">2026</span> Yulduz Ta'lim Markazi. O'quv loyihasi.</p>
+    </div>
+  </footer>
+</body>
+</html>
